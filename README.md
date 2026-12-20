@@ -4,6 +4,16 @@
 
 > 个人学习项目：从零搭建，并逐步演进为带测试、数据库和 Web API 的完整后端服务。
 
+## 快速开始
+
+需要 Python 3.12+。
+
+```bash
+python expense.py --help      # 查看用法
+python expense.py --version   # 查看版本
+python expense.py             # 打印欢迎语
+```
+
 ## 路线图
 
 - [ ] **v0**：`argparse` 子命令 `add` / `list` + JSON 存储 + README（W1）
