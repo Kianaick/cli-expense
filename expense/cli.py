@@ -1,12 +1,8 @@
-"""cli-expense — 命令行记账工具（v0 骨架）。
-
-Day 2：读取命令行参数，打印欢迎语与版本号。
-"""
+"""命令行入口：参数解析与输出。"""
 
 import argparse
-import sys
 
-__version__ = "0.0.1"
+from . import __version__
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -30,4 +26,4 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

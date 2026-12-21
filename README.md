@@ -6,12 +6,24 @@
 
 ## 快速开始
 
-需要 Python 3.12+。
+需要 Python 3.12+ 和 [uv](https://docs.astral.sh/uv/)。
 
 ```bash
-python expense.py --help      # 查看用法
-python expense.py --version   # 查看版本
-python expense.py             # 打印欢迎语
+uv sync                       # 创建 .venv 并安装依赖
+uv run python -m expense --help      # 查看用法
+uv run python -m expense --version   # 查看版本
+uv run python -m expense             # 打印欢迎语
+```
+
+## 项目结构
+
+```text
+expense/
+  __init__.py   # 包标识 + 版本号
+  __main__.py   # python -m expense 入口
+  cli.py        # 命令行参数解析
+  models.py     # 数据模型（骨架，Day 7 填 Expense）
+  storage.py    # 数据存储（骨架，Day 8 填 load/save）
 ```
 
 ## 路线图
